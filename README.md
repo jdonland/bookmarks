@@ -7,13 +7,13 @@
 - [LOL, CAT: The Best Internet is "Weird Heathcliff" Internet](https://theoutline.com/post/4084/the-internet-oddballs-who-think-the-heathcliff-comics-are-deep)
 - [Usagi Yojimbo's Neverending Story](https://www.tcj.com/usagi-yojimbos-neverending-story/)
 - [Everybody's Mad About Heathcliff](https://solrad.co/everybodys-mad-about-heathcliff)
-- [Celebrating the Timeless Allure of Tintin's Aesthetics](https://collegetowns.substack.com/p/celebrating-the-timeless-allure-of)
+- [Celebrating the Timeless Allure of Tintin's Aesthetics](https://www.collegetowns.org/p/celebrating-the-timeless-allure-of)
 - [Calvin and Hobbes and the Price of Integrity](https://therepublicofletters.substack.com/p/calvin-and-hobbes-and-the-price-of) 
  
 ##  Computers & The Web 
  - [Why Nothing Works Anymore](https://www.theatlantic.com/technology/archive/2017/02/the-singularity-in-the-toilet-stall/517551/)
 - [Torching the Modern-Day Library of Alexandria](https://www.theatlantic.com/technology/archive/2017/04/the-tragedy-of-google-books/523320/)
-- [PolitePol RSS Feed Generator](https://politepol.com/en/)
+- [PolitePol RSS Feed Generator](https://politepaul.com/en/)
 - [The Rise and Demise of RSS](https://twobithistory.org/2018/12/18/rss.html)
 - [The Bitter Lesson](http://www.incompleteideas.net/IncIdeas/BitterLesson.html)
 - [Socialism's DIY Computer](https://tribunemag.co.uk/2020/07/make-your-own-self-managed-socialist-microcomputer)
@@ -63,7 +63,7 @@
 - [A Decade of Sore Winners](https://theoutline.com/post/8484/sore-winners-decade)
 - [Canada Is Fake](https://theoutline.com/post/8686/canada-is-fake)
 - [What Moneyball-for-Everything Has Done to American Culture](https://www.theatlantic.com/newsletters/archive/2022/10/sabermetrics-analytics-ruined-baseball-sports-music-film/671924/)
-- [We Live In The Age of The Bullshitter](https://www.currentaffairs.org/2022/12/we-live-in-the-age-of-the-bullshitter)
+- [We Live In The Age of The Bullshitter](https://www.currentaffairs.org/news/2022/12/we-live-in-the-age-of-the-bullshitter)
 - [The Age of Average](https://www.alexmurrell.co.uk/articles/the-age-of-average)
 - [Oops! We Automated Bullshit](https://www.cst.cam.ac.uk/blog/afb21/oops-we-automated-bullshit)
 - [We Live in a Golden Age of Crybullyism](https://www.thenation.com/article/society/crybullyism-bill-ackman-ruling-class/)
@@ -85,7 +85,7 @@
 - [The Everdeck: A Universal Card System](https://thewrongtools.wordpress.com/2019/10/10/the-everdeck/)
 - [Babamots' Homeworlds Site](https://jpeterbaker.github.io/homeworlds/site/index.html)
 - [Hangman Is a Weird Game](https://www.youtube.com/watch?v=le5uGqHKll8)
-- [How To Learn Chess as an Adult](https://www.alexcrompton.com/blog/how-to-learn-chess)
+- [How To Learn Chess as an Adult](https://thoughts.alexcrompton.com/p/how-to-learn-chess)
 - [A Visual History of Chessmen](https://chesshistory.github.io/)
 - [How To Play a Game](https://franklantz.substack.com/p/how-to-play-a-game)
 - [The Rarest Move in Chess](https://www.youtube.com/watch?v=iDnW0WiCqNc)
@@ -99,9 +99,9 @@
 - [Why Is English So Weirdly Different From Other Languages?](https://aeon.co/essays/why-is-english-so-weirdly-different-from-other-languages)
 - [Why Language Might Be the Optimal Self-Regulating System](https://aeon.co/essays/why-language-might-be-the-optimal-self-regulating-system)
 - [The World's Writing Systems](https://www.worldswritingsystems.org/)
-- [IPA: Symbols of Power?](http://pronpack.com/ipa-symbols-of-power/2/)
+- [IPA: Symbols of Power?](https://pronpack.com/ipa-symbols-of-power/2/)
 - [Why These English Phonetic Symbols Are All Wrong](https://www.youtube.com/watch?v=gtnlGH055TA)
-- [mi kama sona e toki pona or Something](https://cohost.org/mcc/post/59045-mi-kama-sona-e-toki)
+- [mi kama sona e toki pona or Something](https://web.archive.org/web/20230813192111/https://cohost.org/mcc/post/59045-mi-kama-sona-e-toki)
 - [English: A vs An](https://www.redblobgames.com/x/2635-a-vs-an/) 
  
 ##  Learning 
@@ -184,14 +184,15 @@
 - [Notes on Managing ADHD](https://borretti.me/article/notes-on-managing-adhd) 
  
 ##  Psychology 
- - [Why Aren't Smart People Happier?](https://experimentalhistory.substack.com/p/why-arent-smart-people-happier)
+ - [Why Aren't Smart People Happier?](https://www.experimental-history.com/p/why-arent-smart-people-happier)
 - [Notes on Puzzles](https://nabeelqu.substack.com/p/notes-on-puzzles)
 - [The Fragile Connection Between Liking And Wanting Is Crucial To Our Survival](http://thekramerisnow.blogspot.com/2024/03/the-fragile-connection-between-liking.html)
 - [The Battle for Attention](https://www.newyorker.com/magazine/2024/05/06/the-battle-for-attention)
 - [What if the Attention Crisis Is All a Distraction?](https://www.newyorker.com/magazine/2025/01/27/the-sirens-call-chris-hayes-book-review)
 - [Phantasia](https://www.newyorker.com/magazine/2025/11/03/some-people-cant-see-mental-images-the-consequences-are-profound)
 - [Incentives Are for Losers](https://www.experimental-history.com/p/incentives-are-for-losers)
-- [Is Will Power Overrated?](https://www.newyorker.com/magazine/2026/09/21/situated-angela-duckworth-book-review) 
+- [Is Will Power Overrated?](https://www.newyorker.com/magazine/2026/09/21/situated-angela-duckworth-book-review)
+- [Bliss Lies on the Other Side of Crushing, Crushing Boredom](https://www.henrikkarlsson.xyz/p/boredom) 
  
 ##  Short Fiction 
  - [Break It Down](https://www.theparisreview.org/fiction/3063/break-it-down-lydia-davis)
@@ -216,7 +217,7 @@
 - [A Handwriting Manual](https://archive.org/details/AHandwritingManual/)
 - [Canons of Renaissance Handwriting](https://journals.uc.edu/index.php/vl/article/view/5265)
 - [Notes on Type Design](https://help.fontlab.com/fontlab/8/tutorials/briem/)
-- [Palatino Nova: A Classical Typeface Redesigned by Hermann Zapf](http://www.linotype.co.jp/P2/Palatino%20nova%20Brochure.pdf)
+- [Palatino Nova](https://zapf-alphabets.com/fonts/palatinonova/)
 - [Three Typefaces for Mathematics](https://web.archive.org/web/20091229042035/http://www.typeculture.com/academic_resource/articles_essays/pdfs/tc_article_47.pdf)
 - [Calligraphy Skills](https://www.calligraphy-skills.com/)
 - [The Secret Law of Page Harmony](https://retinart.net/graphic-design/secret-law-of-page-harmony/)
@@ -227,13 +228,14 @@
 - [A 17th-Century Font in a 21st-Century Thesis](https://www.linyangchen.com/Typography-Fell-Types-font)
 - [Visual History of the Latin Alphabet](https://uclab.fh-potsdam.de/arete/en)
 - [Trajan Rubbing and Recutting](https://letterformarchive.org/news/this-just-in-trajan-rubbing-and-recutting/)
-- [Converting a Typewriter to Colemak](https://soender.blog/Converting-a-Typewriter-to-Colemak/)
+- [Converting a Typewriter to Colemak](https://web.archive.org/web/20250617050701/https://soender.blog/Converting-a-Typewriter-to-Colemak/)
 - [The Doves Type, Revisited](https://www.typeroom.eu/the-doves-type-revisited-robert-green-upgrades-an-iconic-typeface)
 - [Badness 0 (Apostrophe's version)](https://www.youtube.com/watch?v=Y65FRxE7uMc)
 - [The Hardest Working Font in Manhattan](https://aresluna.org/the-hardest-working-font-in-manhattan/)
 - [Pilot Parallel Frankenpens](https://writingatnight.com/pilot-parallel-frankenpens)
 - [The Terrific Experience of Rendering Arabic Typography and Its Technical Debt](https://lr0.org/blog/p/arabic/)
-- [Lloyd Reynolds, Robert Palladino, and Calligraphy at Reed College](https://www.reed.edu/calligraphy/history.html) 
+- [Lloyd Reynolds, Robert Palladino, and Calligraphy at Reed College](https://www.reed.edu/calligraphy/history.html)
+- [Primarium - Handwriting Models](https://primarium.info/handwriting-models/) 
  
 ##  Urbanism & Transit 
  - [50 Reasons Why Everyone Should Want More Walkable Streets](https://www.fastcompany.com/3062989/50-reasons-why-everyone-should-want-more-walkable-streets)
@@ -241,9 +243,9 @@
 - [The Trouble with Billboards](https://adfreecities.org.uk/the-trouble-with-billboards/)
 - [The Housing Theory of Everything](https://worksinprogress.co/issue/the-housing-theory-of-everything)
 - [The People Who Hate People](https://www.theatlantic.com/ideas/archive/2022/05/population-growth-housing-climate-change/629952/)
-- [What I Mean When I Say 'Ban Cars'](https://jalopnik.com/what-i-mean-when-i-say-ban-cars-1849122955)
+- [What I Mean When I Say 'Ban Cars'](https://www.jalopnik.com/what-i-mean-when-i-say-ban-cars-1849122955/)
 - [Why Canadian Cities Just Generally Suck](https://www.canadaland.com/jason-slaughter-why-canadian-cities-suck/)
-- [There's No Such Thing as Affordable Housing](https://www.strongtowns.org/journal/2023/1/3/theres-no-such-thing-as-affordable-housing)
+- [There's No Such Thing as Affordable Housing](https://archive.strongtowns.org/journal/2023/1/3/theres-no-such-thing-as-affordable-housing)
 - [The Hidden Force That Shapes Everything Around Us: Parking](https://www.vox.com/23712664/parking-lots-urban-planning-cities-housing)
 - [Congestion in Cities: Can Road Capacity Expansions Provide a Solution?](https://www.sciencedirect.com/science/article/pii/S0965856423001465?via%3Dihub)
 - [Urbanism: Insidious Globalist Conspiracy or Self-Evident Common Sense?](https://www.youtube.com/watch?v=NzBMAwZlVd8)
@@ -259,7 +261,7 @@
  
 ##  Visual Art 
  - [The Codex Seraphinianus](https://www.thebeliever.net/the-codex-seraphinianus/)
-- [Henry Darger](https://www.saraayers.com/darger.htm)
+- [Henry Darger](https://web.archive.org/web/20260722045240/https://www.saraayers.com/darger.htm)
 - [Pokras Lampas](https://pokraslampas.com/)
 - [Jerry's Map](https://www.jerrysmap.com/the-map)
 - [The Impossible World of M. C. Escher](https://www.theguardian.com/artanddesign/2015/jun/20/the-impossible-world-of-mc-escher)
@@ -273,7 +275,7 @@
 - [Ragna Róbertsdóttir](https://www.artforum.com/events/ragna-robertsdottir-248913/)
 - [Tauba Auerbach in 'Bodies of Knowledge'](https://art21.org/watch/art-in-the-twenty-first-century/s11/tauba-auerbach-in-bodies-of-knowledge/)
 - [Atypography](https://www.atypography.com/)
-- [Kawase Hasui](https://ukiyo-e.org/artist/kawase-hasui) 
+- [Kawase Hasui](https://printjapan.com/artists/kawase-hasui) 
  
 ##  Work & Money 
  - [Pricing Money](http://www.jdawiseman.com/books/pricing-money/Pricing_Money_JDAWiseman.html)
@@ -292,5 +294,5 @@
 - [Panic! at the Job Market](https://matt.sh/panic-at-the-job-market)
 - [6 Lessons I Learned Working at an Art Gallery](https://www.henrikkarlsson.xyz/p/art-gallery)
 - [The Case for Index Funds](https://www.youtube.com/watch?v=Nv5CiRSCVxA)
-- [The 'Passive Income' Trap Ate a Generation of Entrepreneurs](https://www.joanwestenberg.com/the-passive-income-trap-ate-a-generation-of-entrepreneurs/)
+- ["Passive Income" Destroyed a Generation of Entrepreneurs](https://www.joanwestenberg.com/p/passive-income-destroyed-a-generation)
 - [The Rise of Bullshittery](https://マリウス.com/the-rise-of-the-bullshittery/) 
